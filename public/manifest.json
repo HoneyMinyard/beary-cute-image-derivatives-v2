@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T05:22:24.186672+00:00",
+  "generatedAt": "2026-12-25T05:24:52.168949+00:00",
   "images": {
     "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/2%20Piece%20Set/PM-2PS-Blue-18-24M%2BDetails.png": {
       "sourceSha256": "02f019da692c6e6cdbd8a333d9294ac1984f5436a542dc49a5f056592cb52b00",
@@ -3456,6 +3456,1734 @@
         "images/fa8ef21f39e8ba2c154200e22a3440da55b254facef9c2ce3e0f44f44c1facb3-320-q85.webp": "d979a096db736cce070d0f5687effe821e949266fb296144ac40500e41889ea1",
         "images/fa8ef21f39e8ba2c154200e22a3440da55b254facef9c2ce3e0f44f44c1facb3-640-q90.webp": "a0e25e9e0ec09dd85de217fa5d94bc9f6b8d5d39211e68b76ad9de9137f1a269",
         "images/fa8ef21f39e8ba2c154200e22a3440da55b254facef9c2ce3e0f44f44c1facb3-1280-q95.webp": "25e800b2066baf321ac1ba8edead85115d7bcd2f79028c92a3c3e8f7763fae01"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-Yellow-12T%2BSleeve.png": {
+      "sourceSha256": "ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-320-q85.webp",
+        "640": "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-640-q90.webp",
+        "1280": "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-320-q85.webp": "df3e46806859ff4de8bbb2a159c92fcb9ed0bfda1da0cc0e9b4b2c3a2a341e18",
+        "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-640-q90.webp": "c7531981d9a81b0097ff1b3bd3dd1bf856e54337c293bd5be2f1ec8675dfec32",
+        "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-1280-q95.webp": "caf88f763b0070fdbe97bd6cafa8a40226221114b001a5aa7eb64a5ea8e02c1b"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-Yellow-12T.png": {
+      "sourceSha256": "f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-320-q85.webp",
+        "640": "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-640-q90.webp",
+        "1280": "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-320-q85.webp": "a6616583dd4395526525cbe41e8f9bae467f927ae5a16cd39538b9f3b77ddd06",
+        "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-640-q90.webp": "48ac619baad3d92538b388e3e38f939e6a513704b18b3b3a783bcd78f4815f06",
+        "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-1280-q95.webp": "89db3fd289f1edca016244d351ef9a4bb62af5671446b5fce88f6b0e77fb69bf"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/US-PS-Bright%20yellow-14-16T%2BDetails.png": {
+      "sourceSha256": "35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-320-q85.webp",
+        "640": "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-640-q90.webp",
+        "1280": "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-320-q85.webp": "68a7cc8dd266dfe80123dbfa08671a9f6085d78f72a56b0b88ba97d62ebaf2a3",
+        "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-640-q90.webp": "f9c860fe9bdd904de0b3babbb236c7a5c2eb19d35d235b34e7500ec6e327e47e",
+        "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-1280-q95.webp": "ccca44de511864e57c9caaad7a41ab21c1597529323b62a004faa694bba09561"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/US-PS-Bright%20yellow-14-16T%2BSleeve.png": {
+      "sourceSha256": "9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-320-q85.webp",
+        "640": "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-640-q90.webp",
+        "1280": "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-320-q85.webp": "e09e0474d1bf5598e5b8b49f326fa55cd066a1604a4ddabb441a23765dbafbd7",
+        "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-640-q90.webp": "1e78f9cf8d15c2359e02554fd1dfdc96d87deba74be6c81acfb7dc4daf5c6950",
+        "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-1280-q95.webp": "ab01b0387b38320a7539544de07fc68bcd157edc029eff60ef1f59a47f2a84a3"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/US-PS-Bright%20yellow-14-16T.png": {
+      "sourceSha256": "2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-320-q85.webp",
+        "640": "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-640-q90.webp",
+        "1280": "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-320-q85.webp": "12ffa2d47d98bc5c5e72d5efd6c4173d0f7d8952cb7350bbc91d8c1cca82d822",
+        "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-640-q90.webp": "e647bc43a8d13e49e0ebf53eaa0adef880de90dec08bb62cb24cfdfc448ec00d",
+        "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-1280-q95.webp": "7695f5c9f9fde8cf97bcc997bb38972b55c7ee30ddc6a71387777ee71c16e47a"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CK-SH-Khaki-6-9M%2BDetails.png": {
+      "sourceSha256": "f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-320-q85.webp",
+        "640": "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-640-q90.webp",
+        "1280": "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-320-q85.webp": "74878c72ade525595899fe3e5d5404d83ee9209f28817a79db0fb214e6aa62b3",
+        "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-640-q90.webp": "566a84d7b92634a33823f201ade89c8f93d2badf4351a0aef41a74eecb4e731f",
+        "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-1280-q95.webp": "42f0ff31b0fcabb58538aa9afb590cc4b9fd1b3a03a6303dea3258b9bf42aa7b"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CK-SH-Khaki-6-9M.png": {
+      "sourceSha256": "eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-320-q85.webp",
+        "640": "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-640-q90.webp",
+        "1280": "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-320-q85.webp": "98c9645a8d2b1b45b7b04718f2fe61ffed79c8bd00fff8c000bcc2a4e4a65360",
+        "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-640-q90.webp": "52b751a5bf72f7a9155e938fb915dd908536c4191ffee6cacb6265996d55da08",
+        "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-1280-q95.webp": "534d652ebdafec0c3924e3b20c5f366d465c743671ae96ad0befb85b91d382bb"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CK-SH-Nude-6-9M%2BDetails.png": {
+      "sourceSha256": "7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-320-q85.webp",
+        "640": "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-640-q90.webp",
+        "1280": "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-320-q85.webp": "73d985a2910d537adaf2c2bc980a5a95d134edb5c36e15a5ff68ea3ffaf4cc96",
+        "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-640-q90.webp": "001f4156dfc46d6248c810b53aa539140107e3665f686afb3652e1fbac465c11",
+        "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-1280-q95.webp": "a95f3b9d52af69c4fe376613368a7e4d48e944b1ed1dd2601812aad6d50347c0"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CK-SH-Nude-6-9M.png": {
+      "sourceSha256": "1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-320-q85.webp",
+        "640": "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-640-q90.webp",
+        "1280": "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-320-q85.webp": "4f3c4573af26ddbed11ca99ade0899c3044d795716e0367ec9b14f196f8d4409",
+        "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-640-q90.webp": "1be852c06864d57f31617f4742384686cf2c76b7d0cff6e1746ae00cb11b6bb6",
+        "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-1280-q95.webp": "bd0b5d65b9d3c2fc00cee1eb954464319f6d64fe6bf08d68cb340111a51ea1f7"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CP-SH-Khaki-4T%2BDetails.png": {
+      "sourceSha256": "46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-320-q85.webp",
+        "640": "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-640-q90.webp",
+        "1280": "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-320-q85.webp": "5a3dea2f63d62df88f2b1d1510ac4e63cdef6841f2dbcd8b528fdc104ff1c2bc",
+        "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-640-q90.webp": "4ba800c9df604d743f3670082a470290c8911eef3976e5558b1e798168253c54",
+        "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-1280-q95.webp": "51fd16d3dd55736413e2e93c72a078686746aca9b95eeb3496c695c8f23eab4a"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CP-SH-Khaki-4T%2BPocket.png": {
+      "sourceSha256": "626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-320-q85.webp",
+        "640": "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-640-q90.webp",
+        "1280": "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-320-q85.webp": "a2ccf442c908159aaa2f08fd6dbf777bc08c027496577a069ea826245949863a",
+        "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-640-q90.webp": "4b9c65a7c68e6c3da22b1a42f94b8c267f569d27958a1f962f26a05e6ba81658",
+        "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-1280-q95.webp": "69286c0303226b0a3d8c102a3cb174ee1e221c7d94a3ab075eea94afb2114740"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CP-SH-Khaki-4T.png": {
+      "sourceSha256": "dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-320-q85.webp",
+        "640": "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-640-q90.webp",
+        "1280": "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-320-q85.webp": "a0b4227f5eb6fed03c32ae099ec0afadc543d6d0f72e49d6ad437b0354d647db",
+        "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-640-q90.webp": "774dd3f59cae328978eff53e22ab3583927af091685c2ffb5a56b0eea702feeb",
+        "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-1280-q95.webp": "7e86c48d8a47c583b83e2a71f74b9add0d9db7a5c00b5f75a6185c22f7a2cf9c"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CP-SH-Midnight%20Blue-4T%2BDetails.png": {
+      "sourceSha256": "084e76685384bcea02396e3ef692ce41d09b49b1801bcea5120674fc5d312d54",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/084e76685384bcea02396e3ef692ce41d09b49b1801bcea5120674fc5d312d54-320-q85.webp",
+        "640": "images/084e76685384bcea02396e3ef692ce41d09b49b1801bcea5120674fc5d312d54-640-q90.webp",
+        "1280": "images/084e76685384bcea02396e3ef692ce41d09b49b1801bcea5120674fc5d312d54-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/084e76685384bcea02396e3ef692ce41d09b49b1801bcea5120674fc5d312d54-320-q85.webp": "e1766a3d6a23bdf0e61401f65f06c31912d5b035439fc635f08c925bbfd47f62",
+        "images/084e76685384bcea02396e3ef692ce41d09b49b1801bcea5120674fc5d312d54-640-q90.webp": "d9f2ef09ddf421f3cea6a5e2fe711e0fe49293a4bbd34b0a35d563dfe52e0f0d",
+        "images/084e76685384bcea02396e3ef692ce41d09b49b1801bcea5120674fc5d312d54-1280-q95.webp": "29376a1abf4b4e36d01dc8d57de0481df2e85a260a5861f90648d13f479bbaf0"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CP-SH-Midnight%20Blue-4T%2BPocket.png": {
+      "sourceSha256": "92280f427c6b637ae27d79239c81884ff0db67efa5e4b98d8ed33db75cc11732",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/92280f427c6b637ae27d79239c81884ff0db67efa5e4b98d8ed33db75cc11732-320-q85.webp",
+        "640": "images/92280f427c6b637ae27d79239c81884ff0db67efa5e4b98d8ed33db75cc11732-640-q90.webp",
+        "1280": "images/92280f427c6b637ae27d79239c81884ff0db67efa5e4b98d8ed33db75cc11732-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/92280f427c6b637ae27d79239c81884ff0db67efa5e4b98d8ed33db75cc11732-320-q85.webp": "2fc8b81fb7c695d13e0cdfd986c6ce16b60824ee5fe9a22575ea15db1e358bc7",
+        "images/92280f427c6b637ae27d79239c81884ff0db67efa5e4b98d8ed33db75cc11732-640-q90.webp": "f2bd6f0487006e032a8181fdaed227478571ce0e69a47dfa4741662f49de2458",
+        "images/92280f427c6b637ae27d79239c81884ff0db67efa5e4b98d8ed33db75cc11732-1280-q95.webp": "c7921b823301b31b9f8115b2ef27e303a8e8efe915e89c9f67c7ba35ac0aaa06"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CP-SH-Midnight%20Blue-4T.png": {
+      "sourceSha256": "a76e743d7cf7d7321305b89c1355278d86050fb570241ff1ae6415d9d20de3a7",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/a76e743d7cf7d7321305b89c1355278d86050fb570241ff1ae6415d9d20de3a7-320-q85.webp",
+        "640": "images/a76e743d7cf7d7321305b89c1355278d86050fb570241ff1ae6415d9d20de3a7-640-q90.webp",
+        "1280": "images/a76e743d7cf7d7321305b89c1355278d86050fb570241ff1ae6415d9d20de3a7-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/a76e743d7cf7d7321305b89c1355278d86050fb570241ff1ae6415d9d20de3a7-320-q85.webp": "caed8babc14bbde236e6ad81fe608a65023fb9773f4590950eea2832450803c9",
+        "images/a76e743d7cf7d7321305b89c1355278d86050fb570241ff1ae6415d9d20de3a7-640-q90.webp": "d9ba98296a0c662c8037a688ca9bae24ee7ab4c7835647d57c54d43bc1af3beb",
+        "images/a76e743d7cf7d7321305b89c1355278d86050fb570241ff1ae6415d9d20de3a7-1280-q95.webp": "98adb225806092fd673b454db3feeac804edd3b6ec704e878b216e2d6f6a2f35"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Blue%20Violet-12-8M%2BDetails.png": {
+      "sourceSha256": "352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-320-q85.webp",
+        "640": "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-640-q90.webp",
+        "1280": "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-320-q85.webp": "2f4c20b389cc405f773f10aadb7f8e752b5b971236447ed5473af53b19bc8b54",
+        "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-640-q90.webp": "69fd4922d241aae37b60b07ad579a2d91ce36f0fdb3489241d71d235ad4434c6",
+        "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-1280-q95.webp": "a82b22343abf043ca9dc3ce7eb70d55b0330a136c5a9b278e085f8138df224e8"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Blue%20Violet-12-8M%2BPocket.png": {
+      "sourceSha256": "cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-320-q85.webp",
+        "640": "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-640-q90.webp",
+        "1280": "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-320-q85.webp": "b0296d2f67bd6a5014dcfe8c5c9985c6408a04506a805d9cd64332e2d7c34828",
+        "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-640-q90.webp": "1d80e7e59cede330af9877ca4a037d1ce9045010953f869905be574a2781a415",
+        "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-1280-q95.webp": "f919a2110d160e066d211fc1c7a84298f50c740f8f0b097ba184354f48600edb"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Blue%20Violet-12-8M.png": {
+      "sourceSha256": "af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-320-q85.webp",
+        "640": "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-640-q90.webp",
+        "1280": "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-320-q85.webp": "42077d2e192bf4c498f7906d502ea8b1478781a69884c58c19be04b47720555e",
+        "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-640-q90.webp": "fcd8445f80dbec7a8f593ea6f74f4e8e91f840f8424d3930325c46d175df032f",
+        "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-1280-q95.webp": "ad304c2700e6f4865958c71531eb6265122e6e4cf4d559ed121c436f0b239679"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Dark%20Blue-18-24M%2BDetails.png": {
+      "sourceSha256": "ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-320-q85.webp",
+        "640": "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-640-q90.webp",
+        "1280": "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-320-q85.webp": "1724957c339fd8328ec59227c544cc6119cd2b07a77963fef1c29e47857ce780",
+        "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-640-q90.webp": "a105b20f1a6a831fc683bfcdd850f453f7edb6a9e6d6ee80d7982ab9f8804ba1",
+        "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-1280-q95.webp": "b263e2f219ec057375ca0e41d2240d094829453d5656105366e64b3e1dd9e463"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Dark%20Blue-18-24M%2BPocket.png": {
+      "sourceSha256": "a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-320-q85.webp",
+        "640": "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-640-q90.webp",
+        "1280": "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-320-q85.webp": "e3cd990984383a303b641a956406f5ecc38e4569ef557e7ba51b0d889a0280bc",
+        "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-640-q90.webp": "1c2345dba632457e61bab4a3a440c2b4d2e1bbb377d15828da78c5af22580865",
+        "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-1280-q95.webp": "fb551591bebf301740f955086c0c0450f3a4319fd94e2adcba38e7ed15e89324"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Dark%20Blue-18-24M.png": {
+      "sourceSha256": "1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-320-q85.webp",
+        "640": "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-640-q90.webp",
+        "1280": "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-320-q85.webp": "dc2e17ac0ca46b9edc5252640da3f38701966e48561a32eb5707ab45767449f0",
+        "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-640-q90.webp": "719e1b8871282ad038f21eb356ce1507dc0fb2b8274a0586f4578b7ae7de2cf6",
+        "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-1280-q95.webp": "cf0378edef140ae84c5990c7a2654d1998a1ccc7c2794653f1d06c63901a3296"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Dark%20Brown-6-12M%2BDetails.png": {
+      "sourceSha256": "a3de84142067acba64517ab59e7dfbe5f87f4008fd645f848c46e4c0e9b20aad",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/a3de84142067acba64517ab59e7dfbe5f87f4008fd645f848c46e4c0e9b20aad-320-q85.webp",
+        "640": "images/a3de84142067acba64517ab59e7dfbe5f87f4008fd645f848c46e4c0e9b20aad-640-q90.webp",
+        "1280": "images/a3de84142067acba64517ab59e7dfbe5f87f4008fd645f848c46e4c0e9b20aad-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/a3de84142067acba64517ab59e7dfbe5f87f4008fd645f848c46e4c0e9b20aad-320-q85.webp": "a971414d145b43162dce3af4ec10cb78cdff9ab155067c8c815d0500f8f7ee8f",
+        "images/a3de84142067acba64517ab59e7dfbe5f87f4008fd645f848c46e4c0e9b20aad-640-q90.webp": "c1a54a2e86c3ad96609e20da1d4dcc57f5edd5355c426bab974e93737aabaeeb",
+        "images/a3de84142067acba64517ab59e7dfbe5f87f4008fd645f848c46e4c0e9b20aad-1280-q95.webp": "d7c020d0cec59befd6475c6f3bf63ecfac88fcf2a481dd34f09020c1a44c333a"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Dark%20Brown-6-12M%2BPocket.png": {
+      "sourceSha256": "d892f14002f5c1124e6ae0c09cbc45e5329edce78ba7585829cecf1ff6056ccc",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/d892f14002f5c1124e6ae0c09cbc45e5329edce78ba7585829cecf1ff6056ccc-320-q85.webp",
+        "640": "images/d892f14002f5c1124e6ae0c09cbc45e5329edce78ba7585829cecf1ff6056ccc-640-q90.webp",
+        "1280": "images/d892f14002f5c1124e6ae0c09cbc45e5329edce78ba7585829cecf1ff6056ccc-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/d892f14002f5c1124e6ae0c09cbc45e5329edce78ba7585829cecf1ff6056ccc-320-q85.webp": "98bd2da3ec1d6ef949602f34092d07bfaa7563266eb4dad75dcc04f10439fe1f",
+        "images/d892f14002f5c1124e6ae0c09cbc45e5329edce78ba7585829cecf1ff6056ccc-640-q90.webp": "e0c886c78556583641caae5dfea0a5cc1cbfc0a5096e8c1484595983b5849d6a",
+        "images/d892f14002f5c1124e6ae0c09cbc45e5329edce78ba7585829cecf1ff6056ccc-1280-q95.webp": "846f2a35787686c68776b62ba54925f90054f7b6e3487ea7b89eeb2e9863b3bd"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Dark%20Brown-6-12M.png": {
+      "sourceSha256": "1ae1b496bd0e1617357e67326c1a2f3a0dc8ce176500719d37df4d89843cfe57",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/1ae1b496bd0e1617357e67326c1a2f3a0dc8ce176500719d37df4d89843cfe57-320-q85.webp",
+        "640": "images/1ae1b496bd0e1617357e67326c1a2f3a0dc8ce176500719d37df4d89843cfe57-640-q90.webp",
+        "1280": "images/1ae1b496bd0e1617357e67326c1a2f3a0dc8ce176500719d37df4d89843cfe57-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/1ae1b496bd0e1617357e67326c1a2f3a0dc8ce176500719d37df4d89843cfe57-320-q85.webp": "b545b8bf8600610251c8efa008e0f6e7703d51be40f478f033bead4ae2417370",
+        "images/1ae1b496bd0e1617357e67326c1a2f3a0dc8ce176500719d37df4d89843cfe57-640-q90.webp": "56f8351b4be7cb60024369a3d8f8714eaf51345af60bb4bbb248cb367033390b",
+        "images/1ae1b496bd0e1617357e67326c1a2f3a0dc8ce176500719d37df4d89843cfe57-1280-q95.webp": "0b87f9937a88c66a03ffb6a239b8665c5ae8fe69054a982c1d5b9b40c0e12572"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Gray-18-24M%2BDetails.png": {
+      "sourceSha256": "594cffc1b2d87a81538b7e027c053aa6de033a721e4ceffd0ed9ab6a70550ac1",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/594cffc1b2d87a81538b7e027c053aa6de033a721e4ceffd0ed9ab6a70550ac1-320-q85.webp",
+        "640": "images/594cffc1b2d87a81538b7e027c053aa6de033a721e4ceffd0ed9ab6a70550ac1-640-q90.webp",
+        "1280": "images/594cffc1b2d87a81538b7e027c053aa6de033a721e4ceffd0ed9ab6a70550ac1-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/594cffc1b2d87a81538b7e027c053aa6de033a721e4ceffd0ed9ab6a70550ac1-320-q85.webp": "63b74a9023c13293036de0eecdd5426ef83de8a1d58dfb1b262f2eca702ca5e1",
+        "images/594cffc1b2d87a81538b7e027c053aa6de033a721e4ceffd0ed9ab6a70550ac1-640-q90.webp": "e564b0af61b75cad5391ea55c4e8589a33b698ed18a56cc59ff2498191c88c6f",
+        "images/594cffc1b2d87a81538b7e027c053aa6de033a721e4ceffd0ed9ab6a70550ac1-1280-q95.webp": "cde5cc51b03fc49b34eff73b0c929ebae2456ac0eecdd6a6c2a0ec4e208f8b43"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Gray-18-24M%2BPocket.png": {
+      "sourceSha256": "4702042f40628e9f4943a7e402d651025a2d8851eab64cc93ef5febbb3e98e98",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/4702042f40628e9f4943a7e402d651025a2d8851eab64cc93ef5febbb3e98e98-320-q85.webp",
+        "640": "images/4702042f40628e9f4943a7e402d651025a2d8851eab64cc93ef5febbb3e98e98-640-q90.webp",
+        "1280": "images/4702042f40628e9f4943a7e402d651025a2d8851eab64cc93ef5febbb3e98e98-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/4702042f40628e9f4943a7e402d651025a2d8851eab64cc93ef5febbb3e98e98-320-q85.webp": "cbd4ebf2dc5970034c7c6f2a509eac769da862bca3ee905af563915354090009",
+        "images/4702042f40628e9f4943a7e402d651025a2d8851eab64cc93ef5febbb3e98e98-640-q90.webp": "28cff98cb98dd7271dc7a8a8c15f465e789668ec7d6b02ec031f8a05cb6b0f3b",
+        "images/4702042f40628e9f4943a7e402d651025a2d8851eab64cc93ef5febbb3e98e98-1280-q95.webp": "115bb135aa2c3c25e79ece62ff11bc270fa94a3133682135312d0f88492948e9"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Gray-18-24M.png": {
+      "sourceSha256": "6e5286e1ee2f11f51fdd90c77f37f0e6c1e4d78f15baf9e1f94dd6aa74b674e6",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/6e5286e1ee2f11f51fdd90c77f37f0e6c1e4d78f15baf9e1f94dd6aa74b674e6-320-q85.webp",
+        "640": "images/6e5286e1ee2f11f51fdd90c77f37f0e6c1e4d78f15baf9e1f94dd6aa74b674e6-640-q90.webp",
+        "1280": "images/6e5286e1ee2f11f51fdd90c77f37f0e6c1e4d78f15baf9e1f94dd6aa74b674e6-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/6e5286e1ee2f11f51fdd90c77f37f0e6c1e4d78f15baf9e1f94dd6aa74b674e6-320-q85.webp": "44b944236c583b5b8ef54d71d4b8373a8b0d25a028677e51235f5259df51f8ee",
+        "images/6e5286e1ee2f11f51fdd90c77f37f0e6c1e4d78f15baf9e1f94dd6aa74b674e6-640-q90.webp": "7bd87c34e26cb1fdbaffaff192f62c93fe32c5b38beb272b23419f3ddb8ebbe0",
+        "images/6e5286e1ee2f11f51fdd90c77f37f0e6c1e4d78f15baf9e1f94dd6aa74b674e6-1280-q95.webp": "139d1fe9f8c5305aaa4cc28d7918b0ff8dfef032ec742d98750fb2d1be10b473"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Lavender-3T%2BDetails.png": {
+      "sourceSha256": "c7753c35190d84176e1cfb572eeedc6bc4259aa406dacd567548caabb893adf2",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/c7753c35190d84176e1cfb572eeedc6bc4259aa406dacd567548caabb893adf2-320-q85.webp",
+        "640": "images/c7753c35190d84176e1cfb572eeedc6bc4259aa406dacd567548caabb893adf2-640-q90.webp",
+        "1280": "images/c7753c35190d84176e1cfb572eeedc6bc4259aa406dacd567548caabb893adf2-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/c7753c35190d84176e1cfb572eeedc6bc4259aa406dacd567548caabb893adf2-320-q85.webp": "89b48a213266ffc924c61ac47ccc32fddf5f14f0a6c7f87ff10a3448cd7a9b71",
+        "images/c7753c35190d84176e1cfb572eeedc6bc4259aa406dacd567548caabb893adf2-640-q90.webp": "3206135bb51bf04ed5cdfe096aeb2a779c501f2faca3c4ef3a655b713c7f4bb4",
+        "images/c7753c35190d84176e1cfb572eeedc6bc4259aa406dacd567548caabb893adf2-1280-q95.webp": "344928c2c6c3f6df5fb894060aa2c61d3186dfeb2db7da169b23e527330fe161"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Lavender-3T%2BPocket.png": {
+      "sourceSha256": "a67ec55e44a9ed55ca9c341b40028f3e80e57e705bd3dae9278a768d9991453a",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/a67ec55e44a9ed55ca9c341b40028f3e80e57e705bd3dae9278a768d9991453a-320-q85.webp",
+        "640": "images/a67ec55e44a9ed55ca9c341b40028f3e80e57e705bd3dae9278a768d9991453a-640-q90.webp",
+        "1280": "images/a67ec55e44a9ed55ca9c341b40028f3e80e57e705bd3dae9278a768d9991453a-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/a67ec55e44a9ed55ca9c341b40028f3e80e57e705bd3dae9278a768d9991453a-320-q85.webp": "a669c150aec97e2206a76266d21906b8adcf0018875ead0b11fb070474c81282",
+        "images/a67ec55e44a9ed55ca9c341b40028f3e80e57e705bd3dae9278a768d9991453a-640-q90.webp": "b7ebaaf4f1008487b7da40e993e4d386d35f363adbe1b3cf3acda1aaf4daced4",
+        "images/a67ec55e44a9ed55ca9c341b40028f3e80e57e705bd3dae9278a768d9991453a-1280-q95.webp": "7fed7b5c9935d82969cb8f2492f4bd520d2157194b4840c890a2cd447f5d162b"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Lavender-3T.png": {
+      "sourceSha256": "42db2a7818b78bf5efac92a8672c11629d4a3a78bb6b44c8050722f8eae0122d",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/42db2a7818b78bf5efac92a8672c11629d4a3a78bb6b44c8050722f8eae0122d-320-q85.webp",
+        "640": "images/42db2a7818b78bf5efac92a8672c11629d4a3a78bb6b44c8050722f8eae0122d-640-q90.webp",
+        "1280": "images/42db2a7818b78bf5efac92a8672c11629d4a3a78bb6b44c8050722f8eae0122d-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/42db2a7818b78bf5efac92a8672c11629d4a3a78bb6b44c8050722f8eae0122d-320-q85.webp": "167085594680b6de497906f8bc086bbe0f09efbaa949b2ea9429f1a5e8483480",
+        "images/42db2a7818b78bf5efac92a8672c11629d4a3a78bb6b44c8050722f8eae0122d-640-q90.webp": "d5806ad37e63f30963c4ee36004c70ed81e6ed4db426e4b7ad4c315e70d25d14",
+        "images/42db2a7818b78bf5efac92a8672c11629d4a3a78bb6b44c8050722f8eae0122d-1280-q95.webp": "25490832e2f5404bd9f9267391e5743cdc15ecea83192b65e83b7fdce2a11d1f"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Light%20Pink-12-18M%2BDetails.png": {
+      "sourceSha256": "64131b30e66dbcb35fdc7b0b4f46a67ad16bc849b94c255c2fc3768206a09225",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/64131b30e66dbcb35fdc7b0b4f46a67ad16bc849b94c255c2fc3768206a09225-320-q85.webp",
+        "640": "images/64131b30e66dbcb35fdc7b0b4f46a67ad16bc849b94c255c2fc3768206a09225-640-q90.webp",
+        "1280": "images/64131b30e66dbcb35fdc7b0b4f46a67ad16bc849b94c255c2fc3768206a09225-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/64131b30e66dbcb35fdc7b0b4f46a67ad16bc849b94c255c2fc3768206a09225-320-q85.webp": "4aa4a28ed4505d66c25f8277c2c7d8d7269336ff4ae097ae7bf8f4ec0cc24b6e",
+        "images/64131b30e66dbcb35fdc7b0b4f46a67ad16bc849b94c255c2fc3768206a09225-640-q90.webp": "23ddf3083d69063a03482c168e474828a984e3672956977694586de18b66e9fe",
+        "images/64131b30e66dbcb35fdc7b0b4f46a67ad16bc849b94c255c2fc3768206a09225-1280-q95.webp": "1c16dd59c223f4c7be831d193b57685a16bd105e8e2d98ad2434d89dae910f99"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Light%20Pink-12-18M%2BPocket.png": {
+      "sourceSha256": "081513b56b5c1a86e631826d386d0c373ea31790285de2780c11b0a7aa604a6a",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/081513b56b5c1a86e631826d386d0c373ea31790285de2780c11b0a7aa604a6a-320-q85.webp",
+        "640": "images/081513b56b5c1a86e631826d386d0c373ea31790285de2780c11b0a7aa604a6a-640-q90.webp",
+        "1280": "images/081513b56b5c1a86e631826d386d0c373ea31790285de2780c11b0a7aa604a6a-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/081513b56b5c1a86e631826d386d0c373ea31790285de2780c11b0a7aa604a6a-320-q85.webp": "c29636764748fa80341b1ee42442ce221b33db80baa90391ee4aee6cc0863aa9",
+        "images/081513b56b5c1a86e631826d386d0c373ea31790285de2780c11b0a7aa604a6a-640-q90.webp": "55af76367c29d596042595c54f23136a61bdfa92d35685e7b334bdf5e7229078",
+        "images/081513b56b5c1a86e631826d386d0c373ea31790285de2780c11b0a7aa604a6a-1280-q95.webp": "51017f409228963d017faa4ea345173a7f52216891784b63fbd811684c9b647f"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Light%20Pink-12-18M.png": {
+      "sourceSha256": "7e8097685aa2e8b9808ee6aa21b5d146038a795ea3f76a4d8f02b7dd655caaa5",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/7e8097685aa2e8b9808ee6aa21b5d146038a795ea3f76a4d8f02b7dd655caaa5-320-q85.webp",
+        "640": "images/7e8097685aa2e8b9808ee6aa21b5d146038a795ea3f76a4d8f02b7dd655caaa5-640-q90.webp",
+        "1280": "images/7e8097685aa2e8b9808ee6aa21b5d146038a795ea3f76a4d8f02b7dd655caaa5-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/7e8097685aa2e8b9808ee6aa21b5d146038a795ea3f76a4d8f02b7dd655caaa5-320-q85.webp": "f10a1da4d853131c541ba4094e25b65b41014a333d3a2c04e912f8df7ad87b70",
+        "images/7e8097685aa2e8b9808ee6aa21b5d146038a795ea3f76a4d8f02b7dd655caaa5-640-q90.webp": "fd55bb3dd53069ae9aa5cc4856862de59925629c7cf01163b3d4f2d2a22dfd18",
+        "images/7e8097685aa2e8b9808ee6aa21b5d146038a795ea3f76a4d8f02b7dd655caaa5-1280-q95.webp": "c4e175d37ba4cc578f60c3babc0082a24dd06c1d38c2245a0e9afce50d4a4d16"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Light%20yellow-5T%2BDetails.png": {
+      "sourceSha256": "b774d1840487071df7fcb8abd1bcc0236043a6358202de7877581c0ce55218f9",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/b774d1840487071df7fcb8abd1bcc0236043a6358202de7877581c0ce55218f9-320-q85.webp",
+        "640": "images/b774d1840487071df7fcb8abd1bcc0236043a6358202de7877581c0ce55218f9-640-q90.webp",
+        "1280": "images/b774d1840487071df7fcb8abd1bcc0236043a6358202de7877581c0ce55218f9-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/b774d1840487071df7fcb8abd1bcc0236043a6358202de7877581c0ce55218f9-320-q85.webp": "fa058bb6ed04c8b27ea6cde54fe8c303a735b0d47464d3cf8ec4cd46207182af",
+        "images/b774d1840487071df7fcb8abd1bcc0236043a6358202de7877581c0ce55218f9-640-q90.webp": "7ab7e5204bbdedd7f42ea6302b8cd801fbc8826b45e10afc3262384b9e7c0864",
+        "images/b774d1840487071df7fcb8abd1bcc0236043a6358202de7877581c0ce55218f9-1280-q95.webp": "752d1a80193f57bbebf678529a50a61d28ca1d7ae3fecbef794ae91f2a9641db"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Light%20yellow-5T%2BPocket.png": {
+      "sourceSha256": "2459e2a963715898c7c808f63f3517cd2d53b92e4bf41f32aa9f8d0d75eda47f",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/2459e2a963715898c7c808f63f3517cd2d53b92e4bf41f32aa9f8d0d75eda47f-320-q85.webp",
+        "640": "images/2459e2a963715898c7c808f63f3517cd2d53b92e4bf41f32aa9f8d0d75eda47f-640-q90.webp",
+        "1280": "images/2459e2a963715898c7c808f63f3517cd2d53b92e4bf41f32aa9f8d0d75eda47f-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/2459e2a963715898c7c808f63f3517cd2d53b92e4bf41f32aa9f8d0d75eda47f-320-q85.webp": "7ef4f2e93fcce1c18c24bac477265d746de46fb997fe0f22158c81bba437d583",
+        "images/2459e2a963715898c7c808f63f3517cd2d53b92e4bf41f32aa9f8d0d75eda47f-640-q90.webp": "378d6060eaf195c7272543efac7e711bdaa04d6e967e0e39dfeb7202a6d25316",
+        "images/2459e2a963715898c7c808f63f3517cd2d53b92e4bf41f32aa9f8d0d75eda47f-1280-q95.webp": "df757ebf0abc4b6a14d8865d4f42cc0a20153a7854ca2a4e23d954c3f40ada22"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Light%20yellow-5T.png": {
+      "sourceSha256": "8d912cef18cac07f99a48a93c84a6e92f1e164cfb9ea4b0ce1d809c5cf9ae7f9",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/8d912cef18cac07f99a48a93c84a6e92f1e164cfb9ea4b0ce1d809c5cf9ae7f9-320-q85.webp",
+        "640": "images/8d912cef18cac07f99a48a93c84a6e92f1e164cfb9ea4b0ce1d809c5cf9ae7f9-640-q90.webp",
+        "1280": "images/8d912cef18cac07f99a48a93c84a6e92f1e164cfb9ea4b0ce1d809c5cf9ae7f9-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/8d912cef18cac07f99a48a93c84a6e92f1e164cfb9ea4b0ce1d809c5cf9ae7f9-320-q85.webp": "da3db10cc6a677291129f3916affeed201df3b747610c0b53068dd1609e30c5d",
+        "images/8d912cef18cac07f99a48a93c84a6e92f1e164cfb9ea4b0ce1d809c5cf9ae7f9-640-q90.webp": "b187c99c914dfd9b633d03f872991a8d753c1a22c7d95ed9ad716d9e222358b8",
+        "images/8d912cef18cac07f99a48a93c84a6e92f1e164cfb9ea4b0ce1d809c5cf9ae7f9-1280-q95.webp": "6a5d079cec30565d9c0dba6f783fd3055cde915607c18ec0008a9516a7f5dd4b"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Neon%20Orange-2T%2BDetails.png": {
+      "sourceSha256": "773e9fe675a9e04d4ac3c11890f733321cf023ec88f96afaf8137c77f3966744",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/773e9fe675a9e04d4ac3c11890f733321cf023ec88f96afaf8137c77f3966744-320-q85.webp",
+        "640": "images/773e9fe675a9e04d4ac3c11890f733321cf023ec88f96afaf8137c77f3966744-640-q90.webp",
+        "1280": "images/773e9fe675a9e04d4ac3c11890f733321cf023ec88f96afaf8137c77f3966744-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/773e9fe675a9e04d4ac3c11890f733321cf023ec88f96afaf8137c77f3966744-320-q85.webp": "3061f96975b28ba8ed04554ed238fa28f004a3f4f738e1f2e98c594efc6f457a",
+        "images/773e9fe675a9e04d4ac3c11890f733321cf023ec88f96afaf8137c77f3966744-640-q90.webp": "9e103d111206521000153e4662ee469191a69381b018692d688d89616c91cf2f",
+        "images/773e9fe675a9e04d4ac3c11890f733321cf023ec88f96afaf8137c77f3966744-1280-q95.webp": "4d6684766b2bdd5f95541bcb938e1d285952028278ec214036843518495ba1ea"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Neon%20Orange-2T%2BPocket.png": {
+      "sourceSha256": "3c22e49b255bb06344e23aab975cb8bbbd5935558f86a52338ebfd05687d0b7b",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/3c22e49b255bb06344e23aab975cb8bbbd5935558f86a52338ebfd05687d0b7b-320-q85.webp",
+        "640": "images/3c22e49b255bb06344e23aab975cb8bbbd5935558f86a52338ebfd05687d0b7b-640-q90.webp",
+        "1280": "images/3c22e49b255bb06344e23aab975cb8bbbd5935558f86a52338ebfd05687d0b7b-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/3c22e49b255bb06344e23aab975cb8bbbd5935558f86a52338ebfd05687d0b7b-320-q85.webp": "ae798d30ef6cfb13ee852fd0e9b80ba2175b10d2cf93bc2a5993bb71d7b31d50",
+        "images/3c22e49b255bb06344e23aab975cb8bbbd5935558f86a52338ebfd05687d0b7b-640-q90.webp": "14032d15bac731ca71f70ab840e474999ffcc24d0eeaae8e22cb9853c71807bb",
+        "images/3c22e49b255bb06344e23aab975cb8bbbd5935558f86a52338ebfd05687d0b7b-1280-q95.webp": "87c1ecd67a6915395c656b5719b0115950291481cf95ce8399da53d0ed1bf25c"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Neon%20Orange-2T.png": {
+      "sourceSha256": "ebbfc64917919df1d597da0e641a20d1071cd1c3b62c41f29aa405ae48bb8ce7",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/ebbfc64917919df1d597da0e641a20d1071cd1c3b62c41f29aa405ae48bb8ce7-320-q85.webp",
+        "640": "images/ebbfc64917919df1d597da0e641a20d1071cd1c3b62c41f29aa405ae48bb8ce7-640-q90.webp",
+        "1280": "images/ebbfc64917919df1d597da0e641a20d1071cd1c3b62c41f29aa405ae48bb8ce7-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/ebbfc64917919df1d597da0e641a20d1071cd1c3b62c41f29aa405ae48bb8ce7-320-q85.webp": "d99581d5e57b63e4e0bb76d281760fed33c8b32610ee33ca830eb15f4cb892c7",
+        "images/ebbfc64917919df1d597da0e641a20d1071cd1c3b62c41f29aa405ae48bb8ce7-640-q90.webp": "a070c77cd5a99fb5c8aaeea22cd487c6769132fd8d43b39bf47640515227bfb9",
+        "images/ebbfc64917919df1d597da0e641a20d1071cd1c3b62c41f29aa405ae48bb8ce7-1280-q95.webp": "9ff562f4fdfc9a33ede0be43373858eecad5b37690189fd9302e6c5c8475ab4c"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Nude-6-12M%2BDetails.png": {
+      "sourceSha256": "5a7d102cc6d148a12513e0ae275ca48eb6018c8de2e6729b7f7298742f7e8f29",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/5a7d102cc6d148a12513e0ae275ca48eb6018c8de2e6729b7f7298742f7e8f29-320-q85.webp",
+        "640": "images/5a7d102cc6d148a12513e0ae275ca48eb6018c8de2e6729b7f7298742f7e8f29-640-q90.webp",
+        "1280": "images/5a7d102cc6d148a12513e0ae275ca48eb6018c8de2e6729b7f7298742f7e8f29-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/5a7d102cc6d148a12513e0ae275ca48eb6018c8de2e6729b7f7298742f7e8f29-320-q85.webp": "35ceb1bbd0b4a62fac775a08adc2b328cde3c243ca5af606c00c270cdd355514",
+        "images/5a7d102cc6d148a12513e0ae275ca48eb6018c8de2e6729b7f7298742f7e8f29-640-q90.webp": "ef0c5f3690b674a5e2658ef055d3a9a389d3e21eb804e55ac00be416f8414695",
+        "images/5a7d102cc6d148a12513e0ae275ca48eb6018c8de2e6729b7f7298742f7e8f29-1280-q95.webp": "8baa79ef7573fa44baba352553e4bcc0f54e22fbe095f8e8b9cbd7dbb0e5a0f1"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Nude-6-12M%2BPocket.png": {
+      "sourceSha256": "373caf2db49df88aec129b671efb35b27576254fc4bb1eb6ae5af9bd9959bc8c",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/373caf2db49df88aec129b671efb35b27576254fc4bb1eb6ae5af9bd9959bc8c-320-q85.webp",
+        "640": "images/373caf2db49df88aec129b671efb35b27576254fc4bb1eb6ae5af9bd9959bc8c-640-q90.webp",
+        "1280": "images/373caf2db49df88aec129b671efb35b27576254fc4bb1eb6ae5af9bd9959bc8c-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/373caf2db49df88aec129b671efb35b27576254fc4bb1eb6ae5af9bd9959bc8c-320-q85.webp": "e9e3ecffdc83ae4251aa933fa4c058bee51b7c87401195e29e93e6c4fed2523b",
+        "images/373caf2db49df88aec129b671efb35b27576254fc4bb1eb6ae5af9bd9959bc8c-640-q90.webp": "613bd3b6752e41238b69ff8e370f7f888658892e230355207081c4608d6ceabb",
+        "images/373caf2db49df88aec129b671efb35b27576254fc4bb1eb6ae5af9bd9959bc8c-1280-q95.webp": "ced9db496e026069eceac1d8cd2fb0ec112ce7d2ef2dc9a8093c52c0df3b4d86"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Nude-6-12M.png": {
+      "sourceSha256": "81d17fb656af242bf99e063f128368bf7278547b66768c4856e9c9c0cfe63b12",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/81d17fb656af242bf99e063f128368bf7278547b66768c4856e9c9c0cfe63b12-320-q85.webp",
+        "640": "images/81d17fb656af242bf99e063f128368bf7278547b66768c4856e9c9c0cfe63b12-640-q90.webp",
+        "1280": "images/81d17fb656af242bf99e063f128368bf7278547b66768c4856e9c9c0cfe63b12-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/81d17fb656af242bf99e063f128368bf7278547b66768c4856e9c9c0cfe63b12-320-q85.webp": "c257e2189ec418f68f3e4cdb0bdc96bba31e0edcc1a9b5b665c8c05cc36bae48",
+        "images/81d17fb656af242bf99e063f128368bf7278547b66768c4856e9c9c0cfe63b12-640-q90.webp": "116a44929a0991aef5c3fca0b92102b01ecb355a95bd3bb3ee0216160b9c93b3",
+        "images/81d17fb656af242bf99e063f128368bf7278547b66768c4856e9c9c0cfe63b12-1280-q95.webp": "35477d6c670c28d5336b5baeabd4ba5d560383edfbe958978bbb5e40a7ccd175"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-NudeWD-3T%2BDetails.png": {
+      "sourceSha256": "cb811cdf88c73ecbaecff45f5fe81ce627ff374810a7dc4d33b5803c617d1b8f",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/cb811cdf88c73ecbaecff45f5fe81ce627ff374810a7dc4d33b5803c617d1b8f-320-q85.webp",
+        "640": "images/cb811cdf88c73ecbaecff45f5fe81ce627ff374810a7dc4d33b5803c617d1b8f-640-q90.webp",
+        "1280": "images/cb811cdf88c73ecbaecff45f5fe81ce627ff374810a7dc4d33b5803c617d1b8f-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/cb811cdf88c73ecbaecff45f5fe81ce627ff374810a7dc4d33b5803c617d1b8f-320-q85.webp": "d1f25c9c1a7cf0547314ee6bb53b1ec01430ebe24908b9336d4be78ae8d17b43",
+        "images/cb811cdf88c73ecbaecff45f5fe81ce627ff374810a7dc4d33b5803c617d1b8f-640-q90.webp": "5e205d531eaffdf207b6928363a5cd206da92e6df6ab8dba48c8de95919fab9e",
+        "images/cb811cdf88c73ecbaecff45f5fe81ce627ff374810a7dc4d33b5803c617d1b8f-1280-q95.webp": "4bc88384b8a2dee03715b436e4f10e5de24f8e688dfe6ff92166d2256b36d67e"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-NudeWD-3T%2BPocket.png": {
+      "sourceSha256": "8feabf528730e326c45cf3199f5946bd74837b7f3e0bfe5af87e07141d43f06e",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/8feabf528730e326c45cf3199f5946bd74837b7f3e0bfe5af87e07141d43f06e-320-q85.webp",
+        "640": "images/8feabf528730e326c45cf3199f5946bd74837b7f3e0bfe5af87e07141d43f06e-640-q90.webp",
+        "1280": "images/8feabf528730e326c45cf3199f5946bd74837b7f3e0bfe5af87e07141d43f06e-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/8feabf528730e326c45cf3199f5946bd74837b7f3e0bfe5af87e07141d43f06e-320-q85.webp": "6d2a026c8412304febaaf2f3ca230e279b17771b13e0d71f167b1a043dce923c",
+        "images/8feabf528730e326c45cf3199f5946bd74837b7f3e0bfe5af87e07141d43f06e-640-q90.webp": "8d3707c2267dec630c5942fd98edcef29c2a0fd817d94c22eb74943552a48992",
+        "images/8feabf528730e326c45cf3199f5946bd74837b7f3e0bfe5af87e07141d43f06e-1280-q95.webp": "66513992b79d62009fc4038f7241e4c14c80e1f94bb8fcc1de7a17586e51b45f"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-NudeWD-3T.png": {
+      "sourceSha256": "491419ced65b90a8e0d488d0d8ccb3ef1fc8b0d6930f7ff5687142737071d0aa",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/491419ced65b90a8e0d488d0d8ccb3ef1fc8b0d6930f7ff5687142737071d0aa-320-q85.webp",
+        "640": "images/491419ced65b90a8e0d488d0d8ccb3ef1fc8b0d6930f7ff5687142737071d0aa-640-q90.webp",
+        "1280": "images/491419ced65b90a8e0d488d0d8ccb3ef1fc8b0d6930f7ff5687142737071d0aa-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/491419ced65b90a8e0d488d0d8ccb3ef1fc8b0d6930f7ff5687142737071d0aa-320-q85.webp": "5d5ebd3cee60e8aa28ad35e9220c9bc5ba14f05847aa5e4b4a8e7eb180434136",
+        "images/491419ced65b90a8e0d488d0d8ccb3ef1fc8b0d6930f7ff5687142737071d0aa-640-q90.webp": "d92d7b080e934a02a32df86f3944ac48247a355c2a9356d8d001c2a15cb28ba7",
+        "images/491419ced65b90a8e0d488d0d8ccb3ef1fc8b0d6930f7ff5687142737071d0aa-1280-q95.webp": "51bb300668bc533e7fd8535d14ee2b943cb4dc5a5288a4cc713516173f20f402"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Pink-6-12M%2BDetails.png": {
+      "sourceSha256": "746d896090b518209b6572dc29142ddbd5f25c8982af6cd8ab2e88b2cfc1bc08",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/746d896090b518209b6572dc29142ddbd5f25c8982af6cd8ab2e88b2cfc1bc08-320-q85.webp",
+        "640": "images/746d896090b518209b6572dc29142ddbd5f25c8982af6cd8ab2e88b2cfc1bc08-640-q90.webp",
+        "1280": "images/746d896090b518209b6572dc29142ddbd5f25c8982af6cd8ab2e88b2cfc1bc08-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/746d896090b518209b6572dc29142ddbd5f25c8982af6cd8ab2e88b2cfc1bc08-320-q85.webp": "8818d9f6011b01c2c617ac152e6fc85a4da79134b1c8e9b4b411fb17f4f36a70",
+        "images/746d896090b518209b6572dc29142ddbd5f25c8982af6cd8ab2e88b2cfc1bc08-640-q90.webp": "7d28cd4b81c03b08bd31a8ac4c68e2e55ef35ecfa0c10f3a74782882af0bda9f",
+        "images/746d896090b518209b6572dc29142ddbd5f25c8982af6cd8ab2e88b2cfc1bc08-1280-q95.webp": "b76bef4d0ed18260e4d96480c827f6eae41b2721252f91481a23f770dd82a93d"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Pink-6-12M%2BPocket.png": {
+      "sourceSha256": "4341f6fa5968a05ddf7bde22c53f24a97278b6979336eddb28811c98b588cafc",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/4341f6fa5968a05ddf7bde22c53f24a97278b6979336eddb28811c98b588cafc-320-q85.webp",
+        "640": "images/4341f6fa5968a05ddf7bde22c53f24a97278b6979336eddb28811c98b588cafc-640-q90.webp",
+        "1280": "images/4341f6fa5968a05ddf7bde22c53f24a97278b6979336eddb28811c98b588cafc-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/4341f6fa5968a05ddf7bde22c53f24a97278b6979336eddb28811c98b588cafc-320-q85.webp": "f5bdde2aeb43d6b8de15bcac108f0eeab598adbf7115f3892bd57f9d6fca44ac",
+        "images/4341f6fa5968a05ddf7bde22c53f24a97278b6979336eddb28811c98b588cafc-640-q90.webp": "a779383ceaeea72ba7b7dada93599aa3ff202e346e4d5d1e318bbddad27a67d2",
+        "images/4341f6fa5968a05ddf7bde22c53f24a97278b6979336eddb28811c98b588cafc-1280-q95.webp": "cbe316279cce835f524223ec79d82307c665adafc7e8331907d96c7ba622bf9d"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Pink-6-12M.png": {
+      "sourceSha256": "7688a93459a103221ddd05ca86d21b88872fc6a05b9a557506076a8f142e4f62",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/7688a93459a103221ddd05ca86d21b88872fc6a05b9a557506076a8f142e4f62-320-q85.webp",
+        "640": "images/7688a93459a103221ddd05ca86d21b88872fc6a05b9a557506076a8f142e4f62-640-q90.webp",
+        "1280": "images/7688a93459a103221ddd05ca86d21b88872fc6a05b9a557506076a8f142e4f62-1280-q95.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "webp-v2",
+      "tierEncodings": {
+        "320": "q85",
+        "640": "q90",
+        "1280": "q95"
+      },
+      "reusedOriginal": false,
+      "derivativeSha256": {
+        "images/7688a93459a103221ddd05ca86d21b88872fc6a05b9a557506076a8f142e4f62-320-q85.webp": "32feb08dfe9655e7cdcc6bd803796fd90e2d81d984815d84a9c56b9c07ca5f54",
+        "images/7688a93459a103221ddd05ca86d21b88872fc6a05b9a557506076a8f142e4f62-640-q90.webp": "2f041a9430ca28b41b5cea0a4895f4752cd4d6663628d641a5af1b44ac1cd913",
+        "images/7688a93459a103221ddd05ca86d21b88872fc6a05b9a557506076a8f142e4f62-1280-q95.webp": "8d8baff24caf2724d13e7ab8e42c1d7bc5de72077cc87fd7054a789ada368540"
       }
     }
   }
