@@ -1,21 +1,24 @@
 {
   "version": 1,
-  "time": "2026-12-28T08:03:32.144428+00:00",
+  "time": "2026-12-28T18:58:21.600473+00:00",
   "referencedImages": 261,
   "attempted": 48,
   "generated": 0,
-  "unchanged": 48,
-  "failed": 0,
+  "unchanged": 46,
+  "failed": 2,
   "deferred": 0,
   "retired": 0,
   "restored": 0,
   "warnings": [],
-  "failureSourceIds": [],
+  "failureSourceIds": [
+    "56dbd3351724",
+    "3a20761157ee"
+  ],
   "activeEntries": 261,
   "retiredEntries": 0,
   "imageFiles": 783,
   "publicBytes": 136902170,
-  "gitHistoryBytes": 136977722,
+  "gitHistoryBytes": 136979921,
   "generatedBytes": 0,
   "quarantinedFiles": 0,
   "cleanupAllowed": true,
@@ -23,5 +26,5 @@
   "pendingReferencedImages": 0,
   "originalFullSizeEntries": 0,
   "generatedFullSizeEntries": 261,
-  "readyForPreview": true
+  "readyForPreview": false
 }
